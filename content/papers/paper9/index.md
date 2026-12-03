@@ -1,5 +1,5 @@
 ---
-title: "Balancing Technological Panic and Hype:Cognitive and Ethical Implications of AI Trust and Reliance" 
+title: "Balancing technological panic and hype: Cognitive and ethical implications of AI trust and reliance" 
 date: 2026-12-01
 tags: ["offloading", "trust", "artificial intelligence", "ethics", "expertise"]
 author: ["Tori Peña, Julia Soares"]
