@@ -1,5 +1,5 @@
 ---
-title: "Older Adults Rely on the Internet Less Than Younger Adults Despite Showing an Internet Fixation Effect" 
+title: "Older adults rely on the internet less than younger adults despite showing an internet fixation effect" 
 date: 2026-11-25
 tags: ["internet fixation", "older adults", "general knowledge"]
 author: ["Tori Peña, Sydney Di Martino, Sharda Umanath"]
