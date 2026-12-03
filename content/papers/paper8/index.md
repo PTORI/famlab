@@ -1,6 +1,6 @@
 ---
 title: "Older Adults Rely on the Internet Less Than Younger Adults Despite Showing an Internet Fixation Effect" 
-date: In Press
+date: 2026-11-25
 tags: ["internet fixation", "older adults", "general knowledge"]
 author: ["Tori Peña, Sydney Di Martino, Sharda Umanath"]
 description: "People often search for online information using sources such as Google. Interestingly, prior work has shown that younger adults who are required to use the internet on an initial task are more likely to rely on the internet again compared to people who initially were required to use their own memory – known as the internet fixation effect. No work has yet examined whether older adults exhibit this effect." 
