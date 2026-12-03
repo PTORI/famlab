@@ -6,11 +6,11 @@ author: ["Tori Peña, Sydney Di Martino, Sharda Umanath"]
 description: "People often search for online information using sources such as Google. Interestingly, prior work has shown that younger adults who are required to use the internet on an initial task are more likely to rely on the internet again compared to people who initially were required to use their own memory – known as the internet fixation effect. No work has yet examined whether older adults exhibit this effect." 
 summary: "Older adults exhibit the internet fixation effect, but generally rely on the internet less to answer general knowledge questions."
 cover:
-    alt: ""
+    alt: "NA"
     relative: true
 editPost:
-    URL: ""
-    Text: "Psychology & Aging"
+    URL: NA
+    Text: "In Press at Psychology & Aging"
 
 ---
 
