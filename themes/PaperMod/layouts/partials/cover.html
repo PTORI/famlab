@@ -13,7 +13,7 @@
     {{- /* We are not using the .Param.cover.relative to decide the location of image */}}
     {{- /* If we have the image in pageBundle or globalResources we can process the image */}}
 
-    {{- $sizes := (slice "180" "360" "480" "720" "1080" "1500") }}
+    {{- $sizes := (slice "360" "480" "720" "1080" "1500") }}
     {{- $processableFormats := (slice "jpg" "jpeg" "png" "tif" "bmp" "gif") -}}
     {{- if hugo.IsExtended -}}
         {{- $processableFormats = $processableFormats | append "webp" -}}
@@ -39,7 +39,7 @@
                         {{- end }}
                         {{- printf "%s %dw" ($cover.Permalink) ($cover.Width) }}'
                 src="{{ $cover.Permalink }}"
-                sizes="(min-width: 180px) 180px, 100vw"
+                sizes="(min-width: 360px) 360px, 100vw"
                 width="{{ $cover.Width }}" height="{{ $cover.Height }}"
                 alt="{{ $alt }}">
         {{- else }}{{/* Unprocessable image or responsive images disabled */}}
