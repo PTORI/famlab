@@ -7,7 +7,7 @@ cover:
     image: "collab_icon.png"
     imageWidth: 360
     imageHeight: 360
-    relative: false
+    relative: true
 editPost:
 showToc: false
 disableAnchoredHeadings: false
