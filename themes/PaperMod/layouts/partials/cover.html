@@ -13,7 +13,7 @@
     {{- /* We are not using the .Param.cover.relative to decide the location of image */}}
     {{- /* If we have the image in pageBundle or globalResources we can process the image */}}
 
-    {{- $sizes := (slice "360" "480" "720" "1080" "1500") }}
+    {{- $sizes := (slice "180" "360" "480" "720" "1080" "1500") }}
     {{- $processableFormats := (slice "jpg" "jpeg" "png" "tif" "bmp" "gif") -}}
     {{- if hugo.IsExtended -}}
         {{- $processableFormats = $processableFormats | append "webp" -}}
