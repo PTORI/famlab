@@ -5,8 +5,8 @@ description: "Collaboration can simultaneously reinforce and impair memories of 
 summary: "Collaboration can simultaneously reinforce and impair memories of the past. Interestingly, collaboration can also serve as a tool to homogenize memories of the past - giving rise to the formation of collectively shared memories."
 cover:
     image: "collab_icon.png"
-    imageWidth: 35
-    imageHeight: 35
+    imageWidth: 15
+    imageHeight: 15
     relative: true
 editPost:
 showToc: false
