@@ -37,8 +37,7 @@ reliance. Manuscript accepted at Journal of Applied Research in Memory and Cogni
 @article{PeñaetalInPress,
 author = {Tori Peña and Julia Soares},
 year = {2026},
-title = {Balancing technological panic and hype: Cognitive and ethical implications of genAI trust and
-reliance.},
+title = {Balancing technological panic and hype: Cognitive and ethical implications of genAI trust and reliance},
 journal = {Journal of Applied Research in Memory and Cognition},
 pages = {TBD},
 doi = {TBD}
