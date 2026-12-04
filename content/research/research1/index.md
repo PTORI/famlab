@@ -7,7 +7,7 @@ cover:
     image: "collab_icon.png"
     imageWidth: 15
     imageHeight: 15
-    relative: true
+    relative: false
 editPost:
 showToc: false
 disableAnchoredHeadings: false
@@ -28,7 +28,7 @@ Collaboration with other people can homogenize memories (e.g., Greeley et al., 2
 + Rajaram S., Greeley, G.D., & Peña, T. (2025) [book chapter]
 + [Greeley, G.D., Peña, T., Pepe, N.W., Choi, H.-Y., & Rajaram, S. (2025) *Canadian JEP*](greeley_et_al_cjep.pdf)
 + [Pepe, N., Moyer, A., Peña, T., & Rajaram, S. (2023) *PBR*](Pepe-et-al.-2023.pdf)
-+ [Greeley, G. D.*, Peña, T.*, & Rajaram, S. (2022) *MMM*](greeley-et-al-2022.pdf)
++ [Greeley, G. D.^, Peña, T.^, & Rajaram, S. (2022) *MMM*](greeley-et-al-2022.pdf) ^denotes co-authorship
 + Rajaram, S., Peña, T., & Greeley, G. D. (2022) [book chapter]
 
 ---
