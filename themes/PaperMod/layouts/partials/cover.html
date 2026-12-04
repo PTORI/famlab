@@ -40,7 +40,7 @@
                         {{- printf "%s %dw" ($cover.Permalink) ($cover.Width) }}'
                 src="{{ $cover.Permalink }}"
                 sizes="(min-width: 360px) 360px, 100vw"
-                width="{{ $cover.Width }}" height= auto"
+                width="{{ $cover.Width }}" height="{{ $cover.Height }}"
                 alt="{{ $alt }}">
         {{- else }}{{/* Unprocessable image or responsive images disabled */}}
             <img loading="{{ $loading }}" src="{{ $imgdl }}" alt="{{ $alt }}">

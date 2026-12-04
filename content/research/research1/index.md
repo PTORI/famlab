@@ -4,7 +4,7 @@ tags: ["collaborative memory","collective memory"]
 description: "Collaboration can simultaneously reinforce and impair memories of the past. Interestingly, collaboration can also serve as a tool to homogenize memories of the past - giving rise to the formation of collectively shared memories."
 summary: "Collaboration can simultaneously reinforce and impair memories of the past. Interestingly, collaboration can also serve as a tool to homogenize memories of the past - giving rise to the formation of collectively shared memories."
 cover:
-    image: "collab_icon.png"
+    image: <img src="collab_icon.png" style="width: 30px; height: 30px;"/>
     imageWidth: 360
     imageHeight: 360
     relative: true
