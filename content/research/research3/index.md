@@ -24,10 +24,10 @@ Digital technologies, like the internet and social media, are becoming embedded 
 
 #### View
 
-+ [Peña, T. & Soares (in press) *JARMAC*](Peña-Soares-JARMAC-Clean.pdf)
++ [Peña, T.^ & Soares, J.^ (in press) *JARMAC*](Peña-Soares-JARMAC-Clean.pdf) ^denotes co-authorship
 + [Peña, T., Di Martino, S., Umanath, S. (in press) *Psychology & Aging*](Peña-et-al-In-Press-P&A.pdf)
-+ [Peña, T.^, Maswood, R.^, Chen, M., Rajaram, S. (2023) *ACP*](Pena-et-al.-2023.pdf)
-+ [Greeley, G.^, Peña, T.^, Rajaram, S. (2022) *MMM*](greeley-et-al-2022.pdf)
++ [Peña, T.^, Maswood, R.^, Chen, M., Rajaram, S. (2023) *ACP*](Pena-et-al.-2023.pdf) ^denotes co-authorship
++ [Greeley, G.^, Peña, T.^, Rajaram, S. (2022) *MMM*](greeley-et-al-2022.pdf) ^denotes co-authorship
 ---
 
 #### Excerpt from Peña & Soares (in press) at *JARMAC*
